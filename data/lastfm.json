@@ -1,82 +1,16 @@
 {
-  "updatedAt": "2026-11-28T00:55:56.328Z",
+  "updatedAt": "2026-11-28T14:51:31.429Z",
   "username": "nichbar",
   "primary": {
-    "trackName": "Hallelujah",
-    "artistName": "James Morgan & 皇家利物浦爱乐乐团",
-    "albumName": "Pop Goes Classical",
+    "trackName": "Saturday Night",
+    "artistName": "Suede",
+    "albumName": "Coming Up (Deluxe Edition)",
     "nowPlaying": false,
-    "playedUts": 1795827172,
-    "trackUrl": "https://www.last.fm/music/James+Morgan+&+%E7%9A%87%E5%AE%B6%E5%88%A9%E7%89%A9%E6%B5%A6%E7%88%B1%E4%B9%90%E4%B9%90%E5%9B%A2/_/Hallelujah",
-    "imageUrl": null
+    "playedUts": 1795877249,
+    "trackUrl": "https://www.last.fm/music/Suede/_/Saturday+Night",
+    "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/617f35da043e40e9ad4ba33910b74a2d.jpg"
   },
   "albums": [
-    {
-      "albumName": "OK Computer",
-      "artistName": "Radiohead",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/62d26c6cb4ac4bdccb8f3a2a0fd55421.png",
-      "url": "https://www.last.fm/music/Radiohead/_/Meeting+in+the+Aisle"
-    },
-    {
-      "albumName": "MTV Unplugged",
-      "artistName": "The Cranberries",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/770c29a4f203dc574cc4411055895aa6.jpg",
-      "url": "https://www.last.fm/music/The+Cranberries/_/Ode+To+My+Family+(Live)"
-    },
-    {
-      "albumName": "Rubber Soul (Remastered 2009)",
-      "artistName": "The Beatles",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4c8ae59add023440859750e5e60e55bb.png",
-      "url": "https://www.last.fm/music/The+Beatles/_/Norwegian+Wood+(This+Bird+Has+Flown)+(Remastered+2009)"
-    },
-    {
-      "albumName": "Led Zeppelin IV (Remaster)",
-      "artistName": "Led Zeppelin",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9a2226ad18aa11629db1e8f2f306a43a.gif",
-      "url": "https://www.last.fm/music/Led+Zeppelin/_/When+the+Levee+Breaks+(Remaster)"
-    },
-    {
-      "albumName": "All Eyez on Me",
-      "artistName": "2Pac; K-Ci & JoJo",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8bd696cbd4aa4d4eb6d35393232f55e4.png",
-      "url": "https://www.last.fm/music/2Pac;+K-Ci+&+JoJo/_/How+Do+U+Want+It"
-    },
-    {
-      "albumName": "Familiar to Millions",
-      "artistName": "Oasis",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1fcfaf10b2ac43429ed5801ea199848c.png",
-      "url": "https://www.last.fm/music/Oasis/_/Acquiesce"
-    },
-    {
-      "albumName": "Westworld (Music from the HBO® Series - Season 1)",
-      "artistName": "Ramin Djawadi",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b131fa8350a6937401f895642b66d192.jpg",
-      "url": "https://www.last.fm/music/Ramin+Djawadi/_/Sweetwater"
-    },
-    {
-      "albumName": "Viva la Vida or Death and All His Friends",
-      "artistName": "Coldplay",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/df7ea51b2826b60175d4c332e0f7b8ca.jpg",
-      "url": "https://www.last.fm/music/Coldplay/_/Viva+la+Vida"
-    },
-    {
-      "albumName": "In Utero",
-      "artistName": "Nirvana",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f8b772fdce8284a7c20cc254c7b32796.png",
-      "url": "https://www.last.fm/music/Nirvana/_/All+Apologies"
-    },
-    {
-      "albumName": "V (Deluxe)",
-      "artistName": "Adam Levine",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9dcbbb2587be11cca47d21f0619b49df.jpg",
-      "url": "https://www.last.fm/music/Adam+Levine/_/Lost+Stars"
-    },
-    {
-      "albumName": "Some Nights (Deluxe)",
-      "artistName": "fun.",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a45ab918a0b52411bd5a20abbd884e6c.jpg",
-      "url": "https://www.last.fm/music/fun./_/Why+Am+I+the+One+(acoustic)"
-    },
     {
       "albumName": "Coming Up (Deluxe Edition)",
       "artistName": "Suede",
@@ -84,10 +18,22 @@
       "url": "https://www.last.fm/music/Suede/_/Saturday+Night"
     },
     {
+      "albumName": "Westworld (Music from the HBO® Series - Season 1)",
+      "artistName": "Ramin Djawadi",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b131fa8350a6937401f895642b66d192.jpg",
+      "url": "https://www.last.fm/music/Ramin+Djawadi/_/Exit+Music+(For+a+Film)"
+    },
+    {
       "albumName": "Electric Ladyland",
       "artistName": "Jimi Hendrix",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0db56fabb2c71d8073306d3e92b4ff3a.jpg",
       "url": "https://www.last.fm/music/Jimi+Hendrix/_/All+Along+the+Watchtower"
+    },
+    {
+      "albumName": "In Utero",
+      "artistName": "Nirvana",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f8b772fdce8284a7c20cc254c7b32796.png",
+      "url": "https://www.last.fm/music/Nirvana/_/Rape+Me"
     },
     {
       "albumName": "Kid A",
@@ -118,12 +64,6 @@
       "artistName": "Radiohead",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/81bd284ca2532f25d402b1b59f1a8dc6.jpg",
       "url": "https://www.last.fm/music/Radiohead/_/The+Bends"
-    },
-    {
-      "albumName": "Live At Wembley Stadium",
-      "artistName": "Queen",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e5140dd5c5267ffd7657c478819e1dc3.jpg",
-      "url": "https://www.last.fm/music/Queen/_/Who+Wants+To+Live+Forever+(Live+at+Wembley+%2786)"
     },
     {
       "albumName": "The Blueprint 3",
@@ -162,6 +102,12 @@
       "url": "https://www.last.fm/music/Blur/_/Coffee+&+TV"
     },
     {
+      "albumName": "All Eyez on Me",
+      "artistName": "2Pac",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8bd696cbd4aa4d4eb6d35393232f55e4.png",
+      "url": "https://www.last.fm/music/2Pac/_/Holla+at+Me"
+    },
+    {
       "albumName": "Back to Bedlam",
       "artistName": "James Blunt",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3031ceaa16a9d85143cc29119eb8b8bb.jpg",
@@ -178,6 +124,12 @@
       "artistName": "Josh Cohen",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f3b69e5febeeff294aed4b79b76aad3c.jpg",
       "url": "https://www.last.fm/music/Josh+Cohen/_/Bloom"
+    },
+    {
+      "albumName": "Rubber Soul (Remastered 2009)",
+      "artistName": "The Beatles",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4c8ae59add023440859750e5e60e55bb.png",
+      "url": "https://www.last.fm/music/The+Beatles/_/In+My+Life+(Remastered+2009)"
     },
     {
       "albumName": "21",
@@ -222,6 +174,12 @@
       "url": "https://www.last.fm/music/Linkin+Park/_/My+December"
     },
     {
+      "albumName": "OK Computer",
+      "artistName": "Radiohead",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/62d26c6cb4ac4bdccb8f3a2a0fd55421.png",
+      "url": "https://www.last.fm/music/Radiohead/_/Palo+Alto"
+    },
+    {
       "albumName": "Blade Runner 2049 (Original Motion Picture Soundtrack)",
       "artistName": "Hans Zimmer;Benjamin Wallfisch",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a9ba49094731ed61f86bbc8110cc7782.png",
@@ -238,6 +196,12 @@
       "artistName": "The White Stripes; The Glitch Mob",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73ed6ff56e0251ffaa9a10c804bec5c2.jpg",
       "url": "https://www.last.fm/music/The+White+Stripes;+The+Glitch+Mob/_/Seven+Nation+Army+(The+Glitch+Mob+Remix)"
+    },
+    {
+      "albumName": "Live At Wembley Stadium",
+      "artistName": "Queen",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e5140dd5c5267ffd7657c478819e1dc3.jpg",
+      "url": "https://www.last.fm/music/Queen/_/Love+Of+My+Life+(Live+at+Wembley)"
     },
     {
       "albumName": "Trials & Tribulations",
@@ -342,6 +306,12 @@
       "url": "https://www.last.fm/music/Justin+Bieber/_/Baby"
     },
     {
+      "albumName": "Led Zeppelin IV (Remaster)",
+      "artistName": "Led Zeppelin",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9a2226ad18aa11629db1e8f2f306a43a.gif",
+      "url": "https://www.last.fm/music/Led+Zeppelin/_/Stairway+To+Heaven+(Remaster)"
+    },
+    {
       "albumName": "The Cost Of Living - EP",
       "artistName": "The Clash",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c617b9cca499311b5c21a128e9318817.jpg",
@@ -388,6 +358,36 @@
       "artistName": "Queen",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0100143620622a439c981a960394d83e.jpg",
       "url": "https://www.last.fm/music/Queen/_/Keep+Yourself+Alive+(Long+Lost+Retake+%2F+June+1975+%2F+Remastered+2011)"
+    },
+    {
+      "albumName": "MTV Unplugged",
+      "artistName": "The Cranberries",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/770c29a4f203dc574cc4411055895aa6.jpg",
+      "url": "https://www.last.fm/music/The+Cranberries/_/Ode+To+My+Family+(Live)"
+    },
+    {
+      "albumName": "Familiar to Millions",
+      "artistName": "Oasis",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/1fcfaf10b2ac43429ed5801ea199848c.png",
+      "url": "https://www.last.fm/music/Oasis/_/Acquiesce"
+    },
+    {
+      "albumName": "Viva la Vida or Death and All His Friends",
+      "artistName": "Coldplay",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/df7ea51b2826b60175d4c332e0f7b8ca.jpg",
+      "url": "https://www.last.fm/music/Coldplay/_/Viva+la+Vida"
+    },
+    {
+      "albumName": "V (Deluxe)",
+      "artistName": "Adam Levine",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/9dcbbb2587be11cca47d21f0619b49df.jpg",
+      "url": "https://www.last.fm/music/Adam+Levine/_/Lost+Stars"
+    },
+    {
+      "albumName": "Some Nights (Deluxe)",
+      "artistName": "fun.",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a45ab918a0b52411bd5a20abbd884e6c.jpg",
+      "url": "https://www.last.fm/music/fun./_/Why+Am+I+the+One+(acoustic)"
     },
     {
       "albumName": "Pablo Honey",
