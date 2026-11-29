@@ -1,267 +1,27 @@
 {
-  "updatedAt": "2026-11-29T04:53:29.713Z",
+  "updatedAt": "2026-11-29T14:51:20.240Z",
   "username": "nichbar",
   "primary": {
-    "trackName": "空と海の诗",
-    "artistName": "天门",
-    "albumName": "秒速5センチメートル",
+    "trackName": "True Love Waits",
+    "artistName": "Josh Cohen",
+    "albumName": "Radiohead for Solo Piano",
     "nowPlaying": false,
-    "playedUts": 1795927944,
-    "trackUrl": "https://www.last.fm/music/%E5%A4%A9%E9%97%A8/_/%E7%A9%BA%E3%81%A8%E6%B5%B7%E3%81%AE%E8%AF%97",
-    "imageUrl": null
+    "playedUts": 1795963821,
+    "trackUrl": "https://www.last.fm/music/Josh+Cohen/_/True+Love+Waits",
+    "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f3b69e5febeeff294aed4b79b76aad3c.jpg"
   },
   "albums": [
-    {
-      "albumName": "Kid A",
-      "artistName": "Radiohead",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2ed343318c844d19cd897ec67fad11c4.png",
-      "url": "https://www.last.fm/music/Radiohead/_/Idioteque+(Live+At+Canal%252B+Studios,+Paris)"
-    },
-    {
-      "albumName": "EVANGELION:DEATH",
-      "artistName": "鷺巣詩郎",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cf3372bb7bdf4611bd10f00d4a7285fc.png",
-      "url": "https://www.last.fm/music/%E9%B7%BA%E5%B7%A3%E8%A9%A9%E9%83%8E/_/Kanon+D-dur+(Strings+Orchestra)"
-    },
-    {
-      "albumName": "Someone Like You (The Voice Performance)",
-      "artistName": "Amanda Brown",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/11f0c8ac82f646148486a847e79c95fa.png",
-      "url": "https://www.last.fm/music/Amanda+Brown/_/Someone+Like+You+(The+Voice+Performance)"
-    },
-    {
-      "albumName": "The Black Parade",
-      "artistName": "My Chemical Romance",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7675defb2787ce67cd030081eb8ff77c.png",
-      "url": "https://www.last.fm/music/My+Chemical+Romance/_/Teenagers"
-    },
-    {
-      "albumName": "Falling Into You",
-      "artistName": "Céline Dion",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cb8475e59a9f4044692f4462caff7f86.png",
-      "url": "https://www.last.fm/music/C%C3%A9line+Dion/_/Because+You+Loved+Me+(Theme+from+%22Up+Close+and+Personal%22)"
-    },
-    {
-      "albumName": "Blur: The Best Of",
-      "artistName": "Blur",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f003d2e7c704fa146eca3a04e0db51a9.jpg",
-      "url": "https://www.last.fm/music/Blur/_/Coffee+&+TV"
-    },
-    {
-      "albumName": "All Eyez on Me",
-      "artistName": "2Pac",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8bd696cbd4aa4d4eb6d35393232f55e4.png",
-      "url": "https://www.last.fm/music/2Pac/_/Holla+at+Me"
-    },
-    {
-      "albumName": "Coming Up (Deluxe Edition)",
-      "artistName": "Suede",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/617f35da043e40e9ad4ba33910b74a2d.jpg",
-      "url": "https://www.last.fm/music/Suede/_/Trash"
-    },
-    {
-      "albumName": "Back to Bedlam",
-      "artistName": "James Blunt",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3031ceaa16a9d85143cc29119eb8b8bb.jpg",
-      "url": "https://www.last.fm/music/James+Blunt/_/You%27re+Beautiful"
-    },
-    {
-      "albumName": "Some Nights",
-      "artistName": "fun.",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c643374762104e128456da5edfc12e5e.png",
-      "url": "https://www.last.fm/music/fun./_/Carry+On"
-    },
     {
       "albumName": "Radiohead for Solo Piano",
       "artistName": "Josh Cohen",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f3b69e5febeeff294aed4b79b76aad3c.jpg",
-      "url": "https://www.last.fm/music/Josh+Cohen/_/Bloom"
-    },
-    {
-      "albumName": "Rubber Soul (Remastered 2009)",
-      "artistName": "The Beatles",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4c8ae59add023440859750e5e60e55bb.png",
-      "url": "https://www.last.fm/music/The+Beatles/_/In+My+Life+(Remastered+2009)"
-    },
-    {
-      "albumName": "21",
-      "artistName": "Adele",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7694508c2aa520df08bb8e6248bfedf0.png",
-      "url": "https://www.last.fm/music/Adele/_/One+and+Only"
-    },
-    {
-      "albumName": "My Beautiful Dark Twisted Fantasy",
-      "artistName": "Kanye West",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8a071c4b073625018de5f0ac58727511.png",
-      "url": "https://www.last.fm/music/Kanye+West/_/Runaway"
-    },
-    {
-      "albumName": "Whitney",
-      "artistName": "Whitney Houston",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6272f78748271133711743f2c2b19a4f.jpg",
-      "url": "https://www.last.fm/music/Whitney+Houston/_/I+Wanna+Dance+with+Somebody+(Who+Loves+Me)"
-    },
-    {
-      "albumName": "オリジナル・サウンドトラック「機動戦士ガンダム サンダーボルト」/菊地成孔",
-      "artistName": "菊地成孔",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c89cc6913db833651a2026c94fbe8f45.jpg",
-      "url": "https://www.last.fm/music/%E8%8F%8A%E5%9C%B0%E6%88%90%E5%AD%94/_/%E3%81%9F%E3%81%A0%E6%B3%A3%E3%81%8F%E3%81%A0%E3%81%91~Oh+god,+I%27m+alone~"
-    },
-    {
-      "albumName": "The Dark Side of the Moon",
-      "artistName": "Pink Floyd",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4bdd038cacbec705e269edb0fd38419.png",
-      "url": "https://www.last.fm/music/Pink+Floyd/_/Money"
-    },
-    {
-      "albumName": "Parachutes",
-      "artistName": "Coldplay",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5fbcfb7258117e88cb73b45e25c88b01.jpg",
-      "url": "https://www.last.fm/music/Coldplay/_/Trouble"
-    },
-    {
-      "albumName": "Hybrid Theory (Bonus Edition)",
-      "artistName": "Linkin Park",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/56989cdb558cb4f6609eb906029399d8.jpg",
-      "url": "https://www.last.fm/music/Linkin+Park/_/My+December"
-    },
-    {
-      "albumName": "OK Computer",
-      "artistName": "Radiohead",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/62d26c6cb4ac4bdccb8f3a2a0fd55421.png",
-      "url": "https://www.last.fm/music/Radiohead/_/Palo+Alto"
-    },
-    {
-      "albumName": "Blade Runner 2049 (Original Motion Picture Soundtrack)",
-      "artistName": "Hans Zimmer;Benjamin Wallfisch",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a9ba49094731ed61f86bbc8110cc7782.png",
-      "url": "https://www.last.fm/music/Hans+Zimmer;Benjamin+Wallfisch/_/Blade+Runner"
-    },
-    {
-      "albumName": "The Blueprint (Explicit Version)",
-      "artistName": "JAY-Z",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/443569610c07522548fc9099652159c3.png",
-      "url": "https://www.last.fm/music/JAY-Z/_/The+Ruler%27s+Back"
-    },
-    {
-      "albumName": "Seven Nation Army (The Glitch Mob Remix)",
-      "artistName": "The White Stripes; The Glitch Mob",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73ed6ff56e0251ffaa9a10c804bec5c2.jpg",
-      "url": "https://www.last.fm/music/The+White+Stripes;+The+Glitch+Mob/_/Seven+Nation+Army+(The+Glitch+Mob+Remix)"
-    },
-    {
-      "albumName": "Live At Wembley Stadium",
-      "artistName": "Queen",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e5140dd5c5267ffd7657c478819e1dc3.jpg",
-      "url": "https://www.last.fm/music/Queen/_/Love+Of+My+Life+(Live+at+Wembley)"
-    },
-    {
-      "albumName": "Trials & Tribulations",
-      "artistName": "Ace Hood; Future; Rick Ross",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fbe48852d8764e70a2fe5e73da99057b.png",
-      "url": "https://www.last.fm/music/Ace+Hood;+Future;+Rick+Ross/_/Bugatti"
-    },
-    {
-      "albumName": "Get Rich or Die Tryin'",
-      "artistName": "50 Cent",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0df88df2ca9e67709d7a73a3553db7a1.jpg",
-      "url": "https://www.last.fm/music/50+Cent/_/P.I.M.P."
-    },
-    {
-      "albumName": "HEART STATION",
-      "artistName": "宇多田ヒカル",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/700f3432326b3345535bc20bdc259232.jpg",
-      "url": "https://www.last.fm/music/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB/_/Beautiful+World"
-    },
-    {
-      "albumName": "Meteora",
-      "artistName": "Linkin Park",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fee069a98672ac3719f6c766ff6f0f9c.jpg",
-      "url": "https://www.last.fm/music/Linkin+Park/_/Numb"
-    },
-    {
-      "albumName": "Indiana Jones and the Last Crusade (Original Motion Picture Soundtrack)",
-      "artistName": "John Williams",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/698c6304334272d28872adb14446fa85.jpg",
-      "url": "https://www.last.fm/music/John+Williams/_/Finale+&+End+Credits+(From+%22Indiana+Jones+and+the+Last+Crusade%22%2FScore)"
-    },
-    {
-      "albumName": "Hail to the Thief",
-      "artistName": "Radiohead",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55ac8f97bde6cbe5e9a8857b435457e9.jpg",
-      "url": "https://www.last.fm/music/Radiohead/_/Sit+Down+Stand+Up+(Snakes+&+Ladders)"
-    },
-    {
-      "albumName": "Amnesiac",
-      "artistName": "Radiohead",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d59fb77b86ba4dd5d7f99c34564a56ce.jpg",
-      "url": "https://www.last.fm/music/Radiohead/_/Like+Spinning+Plates"
-    },
-    {
-      "albumName": "MTV Unplugged",
-      "artistName": "Oasis",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/92329f20e22257d804a95e7e75fe3f15.jpg",
-      "url": "https://www.last.fm/music/Oasis/_/morning+glory+(live)"
+      "url": "https://www.last.fm/music/Josh+Cohen/_/True+Love+Waits"
     },
     {
       "albumName": "The Bends (Collector's Edition)",
       "artistName": "Radiohead",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/81bd284ca2532f25d402b1b59f1a8dc6.jpg",
-      "url": "https://www.last.fm/music/Radiohead/_/Street+Spirit+(Fade+Out)+%5BAcoustic+Version%5D"
-    },
-    {
-      "albumName": "Nothing Without Love",
-      "artistName": "Nate Ruess",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76513f64964d78cd99c180cf66b7e1.jpg",
-      "url": "https://www.last.fm/music/Nate+Ruess/_/Nothing+Without+Love"
-    },
-    {
-      "albumName": "19",
-      "artistName": "Adele",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/58a9a10b96ac70e224f67c8c41e406e7.png",
-      "url": "https://www.last.fm/music/Adele/_/Chasing+Pavements"
-    },
-    {
-      "albumName": "Daydream",
-      "artistName": "Mariah Carey",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cb3dce5c18d34b582f2329ba001f02.jpg",
-      "url": "https://www.last.fm/music/Mariah+Carey/_/Fantasy"
-    },
-    {
-      "albumName": "Star Wars: The Empire Strikes Back (Original Motion Picture Soundtrack)",
-      "artistName": "John Williams",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/689299dc1d74660a08e08e755b01cafd.jpg",
-      "url": "https://www.last.fm/music/John+Williams/_/The+Imperial+March+(Darth+Vader%27s+Theme)+(From+%22Star+Wars:+The+Empire+Strikes+Back%22%2FScore)"
-    },
-    {
-      "albumName": "Singing Bones",
-      "artistName": "The Handsome Family",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe2c0cce356e1b5f51bf56d5e5b4665a.jpg",
-      "url": "https://www.last.fm/music/The+Handsome+Family/_/Far+From+Any+Road"
-    },
-    {
-      "albumName": "Inception (Music from the Motion Picture)",
-      "artistName": "Hans Zimmer",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe27be04693b9a1c81596bb0af0c26e1.jpg",
-      "url": "https://www.last.fm/music/Hans+Zimmer/_/We+Built+Our+Own+World"
-    },
-    {
-      "albumName": "HIStory - Past, Present and Future - Book I",
-      "artistName": "Michael Jackson",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/124d91edf558a82a897dbd4c798fdaca.jpg",
-      "url": "https://www.last.fm/music/Michael+Jackson/_/You+Are+Not+Alone"
-    },
-    {
-      "albumName": "Trouble Deluxe Edition",
-      "artistName": "Akon",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/61d834acf4be21399256f014e7cd7358.jpg",
-      "url": "https://www.last.fm/music/Akon/_/Pot+of+Gold"
-    },
-    {
-      "albumName": "My World 2.0",
-      "artistName": "Justin Bieber",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cc2b72b088bdc3beb0cdb7636fbe02bb.png",
-      "url": "https://www.last.fm/music/Justin+Bieber/_/Baby"
+      "url": "https://www.last.fm/music/Radiohead/_/Street+Spirit+(Fade+Out)"
     },
     {
       "albumName": "Led Zeppelin IV (Remaster)",
@@ -318,10 +78,28 @@
       "url": "https://www.last.fm/music/Queen/_/Keep+Yourself+Alive+(Long+Lost+Retake+%2F+June+1975+%2F+Remastered+2011)"
     },
     {
+      "albumName": "OK Computer",
+      "artistName": "Radiohead",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/62d26c6cb4ac4bdccb8f3a2a0fd55421.png",
+      "url": "https://www.last.fm/music/Radiohead/_/Meeting+in+the+Aisle"
+    },
+    {
       "albumName": "MTV Unplugged",
       "artistName": "The Cranberries",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/770c29a4f203dc574cc4411055895aa6.jpg",
       "url": "https://www.last.fm/music/The+Cranberries/_/Ode+To+My+Family+(Live)"
+    },
+    {
+      "albumName": "Rubber Soul (Remastered 2009)",
+      "artistName": "The Beatles",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/4c8ae59add023440859750e5e60e55bb.png",
+      "url": "https://www.last.fm/music/The+Beatles/_/Norwegian+Wood+(This+Bird+Has+Flown)+(Remastered+2009)"
+    },
+    {
+      "albumName": "All Eyez on Me",
+      "artistName": "2Pac; K-Ci & JoJo",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/8bd696cbd4aa4d4eb6d35393232f55e4.png",
+      "url": "https://www.last.fm/music/2Pac;+K-Ci+&+JoJo/_/How+Do+U+Want+It"
     },
     {
       "albumName": "Familiar to Millions",
@@ -360,10 +138,22 @@
       "url": "https://www.last.fm/music/fun./_/Why+Am+I+the+One+(acoustic)"
     },
     {
+      "albumName": "Coming Up (Deluxe Edition)",
+      "artistName": "Suede",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/617f35da043e40e9ad4ba33910b74a2d.jpg",
+      "url": "https://www.last.fm/music/Suede/_/Saturday+Night"
+    },
+    {
       "albumName": "Electric Ladyland",
       "artistName": "Jimi Hendrix",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0db56fabb2c71d8073306d3e92b4ff3a.jpg",
       "url": "https://www.last.fm/music/Jimi+Hendrix/_/All+Along+the+Watchtower"
+    },
+    {
+      "albumName": "Kid A",
+      "artistName": "Radiohead",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/2ed343318c844d19cd897ec67fad11c4.png",
+      "url": "https://www.last.fm/music/Radiohead/_/Everything+In+Its+Right+Place+(Live+At+Canal%252B+Studios,+Paris)"
     },
     {
       "albumName": "深呼吸",
@@ -384,10 +174,220 @@
       "url": "https://www.last.fm/music/Rihanna/_/What%27s+My+Name%3F"
     },
     {
+      "albumName": "Live At Wembley Stadium",
+      "artistName": "Queen",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/e5140dd5c5267ffd7657c478819e1dc3.jpg",
+      "url": "https://www.last.fm/music/Queen/_/Who+Wants+To+Live+Forever+(Live+at+Wembley+%2786)"
+    },
+    {
       "albumName": "The Blueprint 3",
       "artistName": "Jay Z; Rihanna; Kanye West",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/85917c40d744fbe5aad91f7bbbaa1193.jpg",
       "url": "https://www.last.fm/music/Jay+Z;+Rihanna;+Kanye+West/_/Run+this+town"
+    },
+    {
+      "albumName": "EVANGELION:DEATH",
+      "artistName": "鷺巣詩郎",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cf3372bb7bdf4611bd10f00d4a7285fc.png",
+      "url": "https://www.last.fm/music/%E9%B7%BA%E5%B7%A3%E8%A9%A9%E9%83%8E/_/Kanon+D-dur+(Strings+Orchestra)"
+    },
+    {
+      "albumName": "Someone Like You (The Voice Performance)",
+      "artistName": "Amanda Brown",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/11f0c8ac82f646148486a847e79c95fa.png",
+      "url": "https://www.last.fm/music/Amanda+Brown/_/Someone+Like+You+(The+Voice+Performance)"
+    },
+    {
+      "albumName": "The Black Parade",
+      "artistName": "My Chemical Romance",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7675defb2787ce67cd030081eb8ff77c.png",
+      "url": "https://www.last.fm/music/My+Chemical+Romance/_/Teenagers"
+    },
+    {
+      "albumName": "Falling Into You",
+      "artistName": "Céline Dion",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cb8475e59a9f4044692f4462caff7f86.png",
+      "url": "https://www.last.fm/music/C%C3%A9line+Dion/_/Because+You+Loved+Me+(Theme+from+%22Up+Close+and+Personal%22)"
+    },
+    {
+      "albumName": "Blur: The Best Of",
+      "artistName": "Blur",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f003d2e7c704fa146eca3a04e0db51a9.jpg",
+      "url": "https://www.last.fm/music/Blur/_/Coffee+&+TV"
+    },
+    {
+      "albumName": "Back to Bedlam",
+      "artistName": "James Blunt",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3031ceaa16a9d85143cc29119eb8b8bb.jpg",
+      "url": "https://www.last.fm/music/James+Blunt/_/You%27re+Beautiful"
+    },
+    {
+      "albumName": "Some Nights",
+      "artistName": "fun.",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c643374762104e128456da5edfc12e5e.png",
+      "url": "https://www.last.fm/music/fun./_/Carry+On"
+    },
+    {
+      "albumName": "21",
+      "artistName": "Adele",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/7694508c2aa520df08bb8e6248bfedf0.png",
+      "url": "https://www.last.fm/music/Adele/_/One+and+Only"
+    },
+    {
+      "albumName": "My Beautiful Dark Twisted Fantasy",
+      "artistName": "Kanye West",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f5afd8fe052b452c999b657664cae99f.png",
+      "url": "https://www.last.fm/music/Kanye+West/_/Runaway"
+    },
+    {
+      "albumName": "Whitney",
+      "artistName": "Whitney Houston",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6272f78748271133711743f2c2b19a4f.jpg",
+      "url": "https://www.last.fm/music/Whitney+Houston/_/I+Wanna+Dance+with+Somebody+(Who+Loves+Me)"
+    },
+    {
+      "albumName": "オリジナル・サウンドトラック「機動戦士ガンダム サンダーボルト」/菊地成孔",
+      "artistName": "菊地成孔",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/c89cc6913db833651a2026c94fbe8f45.jpg",
+      "url": "https://www.last.fm/music/%E8%8F%8A%E5%9C%B0%E6%88%90%E5%AD%94/_/%E3%81%9F%E3%81%A0%E6%B3%A3%E3%81%8F%E3%81%A0%E3%81%91~Oh+god,+I%27m+alone~"
+    },
+    {
+      "albumName": "The Dark Side of the Moon",
+      "artistName": "Pink Floyd",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d4bdd038cacbec705e269edb0fd38419.png",
+      "url": "https://www.last.fm/music/Pink+Floyd/_/Money"
+    },
+    {
+      "albumName": "Parachutes",
+      "artistName": "Coldplay",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/5fbcfb7258117e88cb73b45e25c88b01.jpg",
+      "url": "https://www.last.fm/music/Coldplay/_/Trouble"
+    },
+    {
+      "albumName": "Hybrid Theory (Bonus Edition)",
+      "artistName": "Linkin Park",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/56989cdb558cb4f6609eb906029399d8.jpg",
+      "url": "https://www.last.fm/music/Linkin+Park/_/My+December"
+    },
+    {
+      "albumName": "Blade Runner 2049 (Original Motion Picture Soundtrack)",
+      "artistName": "Hans Zimmer;Benjamin Wallfisch",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a9ba49094731ed61f86bbc8110cc7782.png",
+      "url": "https://www.last.fm/music/Hans+Zimmer;Benjamin+Wallfisch/_/Blade+Runner"
+    },
+    {
+      "albumName": "The Blueprint (Explicit Version)",
+      "artistName": "JAY-Z",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/443569610c07522548fc9099652159c3.png",
+      "url": "https://www.last.fm/music/JAY-Z/_/The+Ruler%27s+Back"
+    },
+    {
+      "albumName": "Seven Nation Army (The Glitch Mob Remix)",
+      "artistName": "The White Stripes; The Glitch Mob",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/73ed6ff56e0251ffaa9a10c804bec5c2.jpg",
+      "url": "https://www.last.fm/music/The+White+Stripes;+The+Glitch+Mob/_/Seven+Nation+Army+(The+Glitch+Mob+Remix)"
+    },
+    {
+      "albumName": "Trials & Tribulations",
+      "artistName": "Ace Hood; Future; Rick Ross",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fbe48852d8764e70a2fe5e73da99057b.png",
+      "url": "https://www.last.fm/music/Ace+Hood;+Future;+Rick+Ross/_/Bugatti"
+    },
+    {
+      "albumName": "Get Rich or Die Tryin'",
+      "artistName": "50 Cent",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0df88df2ca9e67709d7a73a3553db7a1.jpg",
+      "url": "https://www.last.fm/music/50+Cent/_/P.I.M.P."
+    },
+    {
+      "albumName": "HEART STATION",
+      "artistName": "宇多田ヒカル",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/700f3432326b3345535bc20bdc259232.jpg",
+      "url": "https://www.last.fm/music/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB/_/Beautiful+World"
+    },
+    {
+      "albumName": "Meteora",
+      "artistName": "Linkin Park",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fee069a98672ac3719f6c766ff6f0f9c.jpg",
+      "url": "https://www.last.fm/music/Linkin+Park/_/Numb"
+    },
+    {
+      "albumName": "Indiana Jones and the Last Crusade (Original Motion Picture Soundtrack)",
+      "artistName": "John Williams",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/698c6304334272d28872adb14446fa85.jpg",
+      "url": "https://www.last.fm/music/John+Williams/_/Finale+&+End+Credits+(From+%22Indiana+Jones+and+the+Last+Crusade%22%2FScore)"
+    },
+    {
+      "albumName": "Hail to the Thief",
+      "artistName": "Radiohead",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/55ac8f97bde6cbe5e9a8857b435457e9.jpg",
+      "url": "https://www.last.fm/music/Radiohead/_/Sit+Down+Stand+Up+(Snakes+&+Ladders)"
+    },
+    {
+      "albumName": "Amnesiac",
+      "artistName": "Radiohead",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/d59fb77b86ba4dd5d7f99c34564a56ce.jpg",
+      "url": "https://www.last.fm/music/Radiohead/_/Like+Spinning+Plates"
+    },
+    {
+      "albumName": "MTV Unplugged",
+      "artistName": "Oasis",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/92329f20e22257d804a95e7e75fe3f15.jpg",
+      "url": "https://www.last.fm/music/Oasis/_/morning+glory+(live)"
+    },
+    {
+      "albumName": "Nothing Without Love",
+      "artistName": "Nate Ruess",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76513f64964d78cd99c180cf66b7e1.jpg",
+      "url": "https://www.last.fm/music/Nate+Ruess/_/Nothing+Without+Love"
+    },
+    {
+      "albumName": "19",
+      "artistName": "Adele",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/58a9a10b96ac70e224f67c8c41e406e7.png",
+      "url": "https://www.last.fm/music/Adele/_/Chasing+Pavements"
+    },
+    {
+      "albumName": "Daydream",
+      "artistName": "Mariah Carey",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cb3dce5c18d34b582f2329ba001f02.jpg",
+      "url": "https://www.last.fm/music/Mariah+Carey/_/Fantasy"
+    },
+    {
+      "albumName": "Star Wars: The Empire Strikes Back (Original Motion Picture Soundtrack)",
+      "artistName": "John Williams",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/689299dc1d74660a08e08e755b01cafd.jpg",
+      "url": "https://www.last.fm/music/John+Williams/_/The+Imperial+March+(Darth+Vader%27s+Theme)+(From+%22Star+Wars:+The+Empire+Strikes+Back%22%2FScore)"
+    },
+    {
+      "albumName": "Singing Bones",
+      "artistName": "The Handsome Family",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe2c0cce356e1b5f51bf56d5e5b4665a.jpg",
+      "url": "https://www.last.fm/music/The+Handsome+Family/_/Far+From+Any+Road"
+    },
+    {
+      "albumName": "Inception (Music from the Motion Picture)",
+      "artistName": "Hans Zimmer",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe27be04693b9a1c81596bb0af0c26e1.jpg",
+      "url": "https://www.last.fm/music/Hans+Zimmer/_/We+Built+Our+Own+World"
+    },
+    {
+      "albumName": "HIStory - Past, Present and Future - Book I",
+      "artistName": "Michael Jackson",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/124d91edf558a82a897dbd4c798fdaca.jpg",
+      "url": "https://www.last.fm/music/Michael+Jackson/_/You+Are+Not+Alone"
+    },
+    {
+      "albumName": "Trouble Deluxe Edition",
+      "artistName": "Akon",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/61d834acf4be21399256f014e7cd7358.jpg",
+      "url": "https://www.last.fm/music/Akon/_/Pot+of+Gold"
+    },
+    {
+      "albumName": "My World 2.0",
+      "artistName": "Justin Bieber",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cc2b72b088bdc3beb0cdb7636fbe02bb.png",
+      "url": "https://www.last.fm/music/Justin+Bieber/_/Baby"
     },
     {
       "albumName": "Pablo Honey",
