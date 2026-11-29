@@ -1,27 +1,93 @@
 {
-  "updatedAt": "2026-11-29T14:51:20.240Z",
+  "updatedAt": "2026-11-29T23:35:04.843Z",
   "username": "nichbar",
   "primary": {
-    "trackName": "True Love Waits",
-    "artistName": "Josh Cohen",
-    "albumName": "Radiohead for Solo Piano",
+    "trackName": "The Trickster",
+    "artistName": "Radiohead",
+    "albumName": "The Bends (Collector's Edition)",
     "nowPlaying": false,
-    "playedUts": 1795963821,
-    "trackUrl": "https://www.last.fm/music/Josh+Cohen/_/True+Love+Waits",
-    "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f3b69e5febeeff294aed4b79b76aad3c.jpg"
+    "playedUts": 1795995198,
+    "trackUrl": "https://www.last.fm/music/Radiohead/_/The+Trickster",
+    "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/81bd284ca2532f25d402b1b59f1a8dc6.jpg"
   },
   "albums": [
-    {
-      "albumName": "Radiohead for Solo Piano",
-      "artistName": "Josh Cohen",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f3b69e5febeeff294aed4b79b76aad3c.jpg",
-      "url": "https://www.last.fm/music/Josh+Cohen/_/True+Love+Waits"
-    },
     {
       "albumName": "The Bends (Collector's Edition)",
       "artistName": "Radiohead",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/81bd284ca2532f25d402b1b59f1a8dc6.jpg",
-      "url": "https://www.last.fm/music/Radiohead/_/Street+Spirit+(Fade+Out)"
+      "url": "https://www.last.fm/music/Radiohead/_/The+Trickster"
+    },
+    {
+      "albumName": "MTV Unplugged",
+      "artistName": "Oasis",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/92329f20e22257d804a95e7e75fe3f15.jpg",
+      "url": "https://www.last.fm/music/Oasis/_/Don%27t+Look+Back+in+Anger+(Live)"
+    },
+    {
+      "albumName": "19",
+      "artistName": "Adele",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/58a9a10b96ac70e224f67c8c41e406e7.png",
+      "url": "https://www.last.fm/music/Adele/_/Chasing+Pavements"
+    },
+    {
+      "albumName": "Meteora",
+      "artistName": "Linkin Park",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fee069a98672ac3719f6c766ff6f0f9c.jpg",
+      "url": "https://www.last.fm/music/Linkin+Park/_/Somewhere+I+Belong"
+    },
+    {
+      "albumName": "My Beautiful Dark Twisted Fantasy",
+      "artistName": "Kanye West",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f5afd8fe052b452c999b657664cae99f.png",
+      "url": "https://www.last.fm/music/Kanye+West/_/Dark+Fantasy"
+    },
+    {
+      "albumName": "Daydream",
+      "artistName": "Mariah Carey",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cb3dce5c18d34b582f2329ba001f02.jpg",
+      "url": "https://www.last.fm/music/Mariah+Carey/_/Fantasy"
+    },
+    {
+      "albumName": "Star Wars: The Empire Strikes Back (Original Motion Picture Soundtrack)",
+      "artistName": "John Williams",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/689299dc1d74660a08e08e755b01cafd.jpg",
+      "url": "https://www.last.fm/music/John+Williams/_/The+Imperial+March+(Darth+Vader%27s+Theme)+(From+%22Star+Wars:+The+Empire+Strikes+Back%22%2FScore)"
+    },
+    {
+      "albumName": "Singing Bones",
+      "artistName": "The Handsome Family",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe2c0cce356e1b5f51bf56d5e5b4665a.jpg",
+      "url": "https://www.last.fm/music/The+Handsome+Family/_/Far+From+Any+Road"
+    },
+    {
+      "albumName": "Inception (Music from the Motion Picture)",
+      "artistName": "Hans Zimmer",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe27be04693b9a1c81596bb0af0c26e1.jpg",
+      "url": "https://www.last.fm/music/Hans+Zimmer/_/We+Built+Our+Own+World"
+    },
+    {
+      "albumName": "Radiohead for Solo Piano",
+      "artistName": "Josh Cohen",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f3b69e5febeeff294aed4b79b76aad3c.jpg",
+      "url": "https://www.last.fm/music/Josh+Cohen/_/High+and+Dry"
+    },
+    {
+      "albumName": "HIStory - Past, Present and Future - Book I",
+      "artistName": "Michael Jackson",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/124d91edf558a82a897dbd4c798fdaca.jpg",
+      "url": "https://www.last.fm/music/Michael+Jackson/_/You+Are+Not+Alone"
+    },
+    {
+      "albumName": "Trouble Deluxe Edition",
+      "artistName": "Akon",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/61d834acf4be21399256f014e7cd7358.jpg",
+      "url": "https://www.last.fm/music/Akon/_/Pot+of+Gold"
+    },
+    {
+      "albumName": "My World 2.0",
+      "artistName": "Justin Bieber",
+      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cc2b72b088bdc3beb0cdb7636fbe02bb.png",
+      "url": "https://www.last.fm/music/Justin+Bieber/_/Baby"
     },
     {
       "albumName": "Led Zeppelin IV (Remaster)",
@@ -234,12 +300,6 @@
       "url": "https://www.last.fm/music/Adele/_/One+and+Only"
     },
     {
-      "albumName": "My Beautiful Dark Twisted Fantasy",
-      "artistName": "Kanye West",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/f5afd8fe052b452c999b657664cae99f.png",
-      "url": "https://www.last.fm/music/Kanye+West/_/Runaway"
-    },
-    {
       "albumName": "Whitney",
       "artistName": "Whitney Houston",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6272f78748271133711743f2c2b19a4f.jpg",
@@ -306,12 +366,6 @@
       "url": "https://www.last.fm/music/%E5%AE%87%E5%A4%9A%E7%94%B0%E3%83%92%E3%82%AB%E3%83%AB/_/Beautiful+World"
     },
     {
-      "albumName": "Meteora",
-      "artistName": "Linkin Park",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fee069a98672ac3719f6c766ff6f0f9c.jpg",
-      "url": "https://www.last.fm/music/Linkin+Park/_/Numb"
-    },
-    {
       "albumName": "Indiana Jones and the Last Crusade (Original Motion Picture Soundtrack)",
       "artistName": "John Williams",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/698c6304334272d28872adb14446fa85.jpg",
@@ -330,64 +384,10 @@
       "url": "https://www.last.fm/music/Radiohead/_/Like+Spinning+Plates"
     },
     {
-      "albumName": "MTV Unplugged",
-      "artistName": "Oasis",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/92329f20e22257d804a95e7e75fe3f15.jpg",
-      "url": "https://www.last.fm/music/Oasis/_/morning+glory+(live)"
-    },
-    {
       "albumName": "Nothing Without Love",
       "artistName": "Nate Ruess",
       "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/6a76513f64964d78cd99c180cf66b7e1.jpg",
       "url": "https://www.last.fm/music/Nate+Ruess/_/Nothing+Without+Love"
-    },
-    {
-      "albumName": "19",
-      "artistName": "Adele",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/58a9a10b96ac70e224f67c8c41e406e7.png",
-      "url": "https://www.last.fm/music/Adele/_/Chasing+Pavements"
-    },
-    {
-      "albumName": "Daydream",
-      "artistName": "Mariah Carey",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/a8cb3dce5c18d34b582f2329ba001f02.jpg",
-      "url": "https://www.last.fm/music/Mariah+Carey/_/Fantasy"
-    },
-    {
-      "albumName": "Star Wars: The Empire Strikes Back (Original Motion Picture Soundtrack)",
-      "artistName": "John Williams",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/689299dc1d74660a08e08e755b01cafd.jpg",
-      "url": "https://www.last.fm/music/John+Williams/_/The+Imperial+March+(Darth+Vader%27s+Theme)+(From+%22Star+Wars:+The+Empire+Strikes+Back%22%2FScore)"
-    },
-    {
-      "albumName": "Singing Bones",
-      "artistName": "The Handsome Family",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe2c0cce356e1b5f51bf56d5e5b4665a.jpg",
-      "url": "https://www.last.fm/music/The+Handsome+Family/_/Far+From+Any+Road"
-    },
-    {
-      "albumName": "Inception (Music from the Motion Picture)",
-      "artistName": "Hans Zimmer",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/fe27be04693b9a1c81596bb0af0c26e1.jpg",
-      "url": "https://www.last.fm/music/Hans+Zimmer/_/We+Built+Our+Own+World"
-    },
-    {
-      "albumName": "HIStory - Past, Present and Future - Book I",
-      "artistName": "Michael Jackson",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/124d91edf558a82a897dbd4c798fdaca.jpg",
-      "url": "https://www.last.fm/music/Michael+Jackson/_/You+Are+Not+Alone"
-    },
-    {
-      "albumName": "Trouble Deluxe Edition",
-      "artistName": "Akon",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/61d834acf4be21399256f014e7cd7358.jpg",
-      "url": "https://www.last.fm/music/Akon/_/Pot+of+Gold"
-    },
-    {
-      "albumName": "My World 2.0",
-      "artistName": "Justin Bieber",
-      "imageUrl": "https://lastfm-img.freetls.fastly.net/i/u/300x300/cc2b72b088bdc3beb0cdb7636fbe02bb.png",
-      "url": "https://www.last.fm/music/Justin+Bieber/_/Baby"
     },
     {
       "albumName": "Pablo Honey",
